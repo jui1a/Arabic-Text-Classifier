@@ -1,4 +1,4 @@
-gardio
+gradio
 scikit-learn
 pandas
 nltk
