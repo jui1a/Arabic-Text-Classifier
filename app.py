@@ -223,7 +223,7 @@ if len(corrections) > 0:
 
 
 robot_img = ''
-if os.path.exists('IMG_0726.jpeg'):
+if os.path.exists('IMG_0726.JPG'):
     with open('IMG_0726.JPG', 'rb') as f:
         robot_img = base64.b64encode(f.read()).decode()
 
