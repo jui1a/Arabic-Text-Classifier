@@ -1,0 +1,6 @@
+gardio
+scikit-learn
+pandas
+nltk
+openpyxl
+huggingface_hub
